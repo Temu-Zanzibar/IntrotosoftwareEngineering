@@ -11,3 +11,8 @@ To control complexity, engineers introduced structured programming, modular desi
 
 ## 4. Agile, DevOps, and Modern Software Engineering (2000s–Present)
 Rapidly changing user needs led to the **Agile Manifesto (2001)**, emphasizing iterative development, collaboration, and quick feedback. Today, modern software engineering integrates automated testing, CI/CD pipelines, cloud-native architecture, DevOps practices, and AI-assisted development to deliver reliable software continuously.
+
+---
+**Author:** Temesgen Tamire    
+
+**ID:** ETS1628/18
