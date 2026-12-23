@@ -1,37 +1,62 @@
-Pull Requests: Bringing Teamwork Together
+Code of Ethics and Professional Conduct in Software Engineering
 
-What Is a Pull Request?
+ 1. Introduction
 
-A Pull Request (PR) is a request to merge changes from one Git branch into another branch, usually "main".
+A code of ethics is a set of rules and principles that guides software engineers on how to behave professionally and responsibly. It helps engineers make the right decisions when designing, developing, testing, and maintaining software.
 
-It allows team members to share their work without directly changing the main project.
+Ethics is important in software engineering because software affects people's lives, businesses, society, and the environment. Therefore, software engineers must consider the consequences of their work.
 
-Why Are Pull Requests Important?
+2. Main Ethical Principles
 
-- Code Review: Team members can check the changes before merging.
-- Teamwork: Developers can discuss and suggest improvements.
-- Quality: Mistakes can be identified and corrected early.
-- Safety: The main branch stays protected while changes are reviewed.
+Software engineers should follow these important ethical principles:
 
-How Does It Work?
+  1. Public Interest
 
-1. A contributor creates a separate branch.
-2. They make changes and commit their work.
-3. They push the branch to GitHub.
-4. They open a Pull Request into "main".
-5. Other members review the changes.
-6. The Maintainer approves and merges the Pull Request.
+Software engineers should work to protect the safety, health, and well-being of the public. They should develop software that benefits society and does not cause harm.
 
-Example Commands
+  2. Honesty
 
-Push a branch to GitHub:
+Engineers must be honest about their skills, experience, and the quality of their work. They should not provide false information or hide mistakes.
 
-git push -u origin feature/pull-requests
+   3. Confidentiality
 
-Check your current branch and working status:
+Software engineers must protect private information belonging to clients, companies, and users. They should not share confidential information without permission.
 
-git status
+  4. Professional Competence
 
-Remember
+Engineers should have the necessary knowledge and skills to perform their duties. They must continuously learn new technologies and improve their abilities.
 
-A Pull Request is more than a request to merge code. It is an opportunity to review, discuss, improve, and build better software together.
+  5. Respect
+
+Software engineers should respect their colleagues, clients, and users. They must avoid discrimination, harassment, and unfair treatment.
+
+  6. Responsibility
+
+Engineers should take responsibility for their decisions and actions. They should identify errors, report problems, and work toward finding solutions.
+
+3. Professional Conduct in Software Engineering
+
+Professional conduct refers to the way software engineers behave in their workplace and when dealing with others.
+
+Good professional conduct includes:
+
+Completing assigned tasks honestly and on time.
+Avoiding plagiarism and respecting other people's work.
+Protecting users' personal information.
+Following company rules and professional standards.
+Communicating respectfully with team members.
+Reporting security weaknesses and software errors.
+Avoiding the misuse of technology.
+Taking responsibility for the quality of software.
+
+4. Real-Life Example
+
+Imagine a software engineer developing a banking application discovers a security weakness that could expose customers' personal information and money.
+
+A responsible engineer should report the problem to the development team immediately and help fix it before the application is released. Hiding the problem would be unethical because it could harm customers.
+
+This example shows why honesty, responsibility, and public interest are important in software engineering.
+
+5. Conclusion
+
+In conclusion, a code of ethics and professional conduct plays an important role in software engineering. It guides engineers to make responsible decisions, protect users, respect others, and maintain professional standards. Following ethical principles helps build trust between software engineers, organizations, and society. It also contributes to the development of safe, reliable, and high-quality software.
